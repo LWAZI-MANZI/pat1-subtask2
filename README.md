@@ -10,7 +10,7 @@ int main() {
     cin >> temp1;
 
     cout << "Enter the second temperature reading: ";
-    cin >> temp2;
+    cin >> temp2; 
 
     cout << "Enter the third temperature reading: ";
     cin >> temp3;
